@@ -1,0 +1,1 @@
+# QuickGen-Inventory-Management-System
